@@ -32,8 +32,8 @@ After installing, you will need to grab your Hackatime API key and paste it into
 1. Open your Unity project
 2. Go to ***Window > Hackatime***
 3. Insert your API key into the text field (grab it from the Config File on your settings page: https://hackatime.hackclub.com/my/settings)
-4. Click "**Save Preferences**"
-5. **You are done!**
+5. Click "**Save Preferences**"
+6. **You are done!**
 
 
 ### Hackatime should start tracking these events:
@@ -49,6 +49,8 @@ After installing, you will need to grab your Hackatime API key and paste it into
 
 
 ## If something goes wrong
+
+**Getting an error about a JSON parse error from the plugin?** You may have to add a slash to the end of your API URL in the plugin's preferences window.
 
 **Can't see your time?** Go back to the [setup page](https://hackatime.hackclub.com/setup) and try again.
 
